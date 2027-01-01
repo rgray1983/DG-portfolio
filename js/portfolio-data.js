@@ -48,9 +48,15 @@ window.PortfolioData = {
     "images": [
       {
         "src": "images/display/playflow.svg",
-        "alt": "PlayFlow dashboard with attendance and party schedule",
+        "alt": "PlayFlow staff dashboard for Palmetto Playhouse",
         "layout": "full",
-        "caption": "Interface illustration with fictional sample data."
+        "caption": "The dashboard brings attendance, party bookings and daily sales together. Shown in sandbox mode."
+      },
+      {
+        "src": "images/display/playflow-actions.svg",
+        "layout": "full",
+        "alt": "PlayFlow quick actions",
+        "caption": "Staff can start a check-in, book a party, open the register or look up a family from the same panel."
       }
     ],
     "demo": "playflow"
@@ -480,7 +486,7 @@ window.PortfolioData = {
           "Parent portal"
         ],
         "image": "images/display/playflow.svg",
-        "alt": "PlayFlow dashboard with attendance and party schedule",
+        "alt": "PlayFlow staff dashboard for Palmetto Playhouse",
         "categories": [
           "apps"
         ],
@@ -488,8 +494,8 @@ window.PortfolioData = {
         "fit": "contain",
         "tone": "ink",
         "span": 12,
-        "width": 1440,
-        "height": 900
+        "width": 2400,
+        "height": 1500
       }
     ]
   },
