@@ -4,10 +4,17 @@ window.PortfolioData = {
     { id: 'packaging', label: 'Packaging' },
     { id: 'branding', label: 'Branding' },
     { id: 'apparel', label: 'Apparel' },
-    { id: 'digital', label: 'Digital' }
+    { id: 'websites', label: 'Websites' },
+    { id: 'apps', label: 'Apps' }
   ],
 
   projectRoutes: {
+  "playflow": "work/playflow/index.html",
+  "graphicsflow": "work/graphicsflow/index.html",
+  "scoreflow": "work/scoreflow/index.html",
+  "tek": "work/tek/index.html",
+  "extn": "work/extn/index.html",
+
     ameriserv: 'work/ameriserv/index.html',
     earlybird: 'work/early-bird/index.html',
     signalpoint: 'work/signal-point/index.html',
@@ -16,6 +23,167 @@ window.PortfolioData = {
   },
 
   projects: {
+  "playflow": {
+    "title": "PlayFlow",
+    "kicker": "Staff dashboard · Parent portal",
+    "intro": "I designed PlayFlow around the moment a family walks into an indoor playground. Staff need to know who can play, who needs a waiver and what’s already been paid.",
+    "meta": [
+      "Role: Design & development",
+      "Application design"
+    ],
+    "sections": [
+      {
+        "title": "The challenge",
+        "copy": "A parent may arrive with several children. A single status for the family can hide a missing waiver for one child."
+      },
+      {
+        "title": "Design decisions",
+        "copy": "I put the waiver status next to each child and kept the running total close to the check-in action. Staff can keep the conversation going while they work."
+      },
+      {
+        "title": "The handoff",
+        "copy": "Parents can handle waivers and party bookings before they arrive. Staff see the same visit and booking details at the counter."
+      }
+    ],
+    "images": [
+      {
+        "src": "images/display/playflow.svg",
+        "alt": "PlayFlow dashboard with attendance and party schedule",
+        "layout": "full",
+        "caption": "Interface illustration with fictional sample data."
+      }
+    ],
+    "demo": "playflow"
+  },
+  "graphicsflow": {
+    "title": "GraphicsFlow",
+    "kicker": "Production workflow · Client portal",
+    "intro": "I built GraphicsFlow to run design jobs at EXTN Graphics, from the first request through artwork approval and billing.",
+    "meta": [
+      "Role: Design & development",
+      "Application design"
+    ],
+    "sections": [
+      {
+        "title": "The challenge",
+        "copy": "Feedback can arrive several revisions into a job. The production question is simple: which version did the customer approve?"
+      },
+      {
+        "title": "Design decisions",
+        "copy": "I organized the work around a job record, giving the artwork, customer and approval status a common reference."
+      },
+      {
+        "title": "The handoff",
+        "copy": "The customer portal gives clients a place to review proofs and share them with an end customer. A revision request sends the work back for another pass."
+      }
+    ],
+    "images": [
+      {
+        "src": "images/display/graphicsflow.svg",
+        "alt": "GraphicsFlow job dashboard with proof status",
+        "layout": "full",
+        "caption": "Interface illustration with fictional sample data."
+      }
+    ],
+    "demo": "graphicsflow"
+  },
+  "scoreflow": {
+    "title": "ScoreFlow",
+    "kicker": "Mobile scoring · Live viewer",
+    "intro": "I designed ScoreFlow for the parent keeping score courtside and the family following a volleyball match from home.",
+    "meta": [
+      "Role: Design & development",
+      "Application design"
+    ],
+    "sections": [
+      {
+        "title": "The challenge",
+        "copy": "A rally ends, the whistle blows and the next serve is already coming. The person keeping score has seconds to record a point."
+      },
+      {
+        "title": "Design decisions",
+        "copy": "I separated the scoring controls from the family view. The scorer can correct a tap, while viewers see the score without any editing controls."
+      },
+      {
+        "title": "The handoff",
+        "copy": "A shareable match view keeps the set and score together. It gives family members a way to follow the match without asking for updates."
+      }
+    ],
+    "images": [
+      {
+        "src": "images/display/scoreflow.svg",
+        "alt": "ScoreFlow scoring controls and family view on two phones",
+        "layout": "full",
+        "caption": "Interface illustration with fictional sample data."
+      }
+    ],
+    "demo": "scoreflow"
+  },
+  "tek": {
+    "title": "TekSolutions1",
+    "kicker": "Web design · Development",
+    "intro": "I rebuilt a commercial technology website around a question customers can answer: what do you need installed at your facility?",
+    "meta": [
+      "Role: Design & development",
+      "Responsive website"
+    ],
+    "sections": [
+      {
+        "title": "The challenge",
+        "copy": "Structured cabling, surveillance and access control serve different needs. Visitors need to recognize their project quickly."
+      },
+      {
+        "title": "Design decisions",
+        "copy": "I paired plain service names with installation photography. A close view of the network rack shows the workmanship before visitors read the details."
+      },
+      {
+        "title": "The handoff",
+        "copy": "Service pages and the project gallery lead into a contact form so visitors can describe their facility and the scope of the work."
+      }
+    ],
+    "images": [
+      {
+        "src": "images/display/tek.svg",
+        "alt": "TekSolutions1 homepage with network installation photograph",
+        "layout": "full",
+        "caption": "Homepage mockup adapted from the site design."
+      }
+    ],
+    "url": "https://www.teksolutions1.com/"
+  },
+  "extn": {
+    "title": "EXTN Graphics",
+    "kicker": "Brand identity · Web development",
+    "intro": "I designed my studio website for packaging teams that need an extra set of hands when production work piles up.",
+    "meta": [
+      "Role: Design & development",
+      "Responsive website"
+    ],
+    "sections": [
+      {
+        "title": "The challenge",
+        "copy": "A production manager needs to know what I can take on, what to send and how the finished files will come back."
+      },
+      {
+        "title": "Design decisions",
+        "copy": "I used the bracketed X from the identity as a visual anchor and organized services around practical jobs like adapting artwork to a dieline."
+      },
+      {
+        "title": "The handoff",
+        "copy": "The process page explains the handoff. A project inquiry starts the conversation, while returning clients can go straight to their portal."
+      }
+    ],
+    "images": [
+      {
+        "src": "images/display/extn.svg",
+        "alt": "EXTN Graphics homepage featuring the bracketed X",
+        "layout": "full",
+        "caption": "Homepage mockup adapted from the site design."
+      }
+    ],
+    "url": "https://www.extngraphics.com/"
+  },
+
     ameriserv: {
       kicker: 'Brand Identity · Web Design · Brand Guidelines',
       title: 'AmeriServ Rebrand',
@@ -298,6 +466,127 @@ window.PortfolioData = {
             }
           ]
         },
+  {
+    "id": "r-playflow",
+    "rhythm": "hero",
+    "align": "end",
+    "items": [
+      {
+        "id": "playflow",
+        "project": "playflow",
+        "title": "PlayFlow",
+        "disciplines": [
+          "Staff dashboard",
+          "Parent portal"
+        ],
+        "image": "images/display/playflow.svg",
+        "alt": "PlayFlow dashboard with attendance and party schedule",
+        "categories": [
+          "apps"
+        ],
+        "aspect": "8 / 5",
+        "fit": "contain",
+        "tone": "ink",
+        "span": 12,
+        "width": 1440,
+        "height": 900
+      }
+    ]
+  },
+  {
+    "id": "r-apps",
+    "rhythm": "pair",
+    "align": "end",
+    "items": [
+      {
+        "id": "graphicsflow",
+        "project": "graphicsflow",
+        "title": "GraphicsFlow",
+        "disciplines": [
+          "Production workflow",
+          "Client portal"
+        ],
+        "image": "images/display/graphicsflow.svg",
+        "alt": "GraphicsFlow job dashboard with proof status",
+        "categories": [
+          "apps"
+        ],
+        "aspect": "8 / 5",
+        "fit": "contain",
+        "tone": "ink",
+        "span": 6,
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "id": "scoreflow",
+        "project": "scoreflow",
+        "title": "ScoreFlow",
+        "disciplines": [
+          "Mobile scoring",
+          "Live viewer"
+        ],
+        "image": "images/display/scoreflow.svg",
+        "alt": "ScoreFlow scoring controls and family view on two phones",
+        "categories": [
+          "apps"
+        ],
+        "aspect": "8 / 5",
+        "fit": "contain",
+        "tone": "ink",
+        "span": 6,
+        "width": 1440,
+        "height": 900
+      }
+    ]
+  },
+  {
+    "id": "r-websites",
+    "rhythm": "pair",
+    "align": "end",
+    "items": [
+      {
+        "id": "tek",
+        "project": "tek",
+        "title": "TekSolutions1",
+        "disciplines": [
+          "Web design",
+          "Development"
+        ],
+        "image": "images/display/tek.svg",
+        "alt": "TekSolutions1 homepage with network installation photograph",
+        "categories": [
+          "websites"
+        ],
+        "aspect": "8 / 5",
+        "fit": "contain",
+        "tone": "ink",
+        "span": 6,
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "id": "extn",
+        "project": "extn",
+        "title": "EXTN Graphics",
+        "disciplines": [
+          "Brand identity",
+          "Web development"
+        ],
+        "image": "images/display/extn.svg",
+        "alt": "EXTN Graphics homepage featuring the bracketed X",
+        "categories": [
+          "websites"
+        ],
+        "aspect": "8 / 5",
+        "fit": "contain",
+        "tone": "ink",
+        "span": 6,
+        "width": 1440,
+        "height": 900
+      }
+    ]
+  },
     {
           id: 'r-mattress',
           rhythm: 'chapter',
@@ -432,7 +721,7 @@ window.PortfolioData = {
               disciplines: ['Web Design', 'Interface'],
               image: 'images/display/pph-site.jpg',
               alt: 'Palmetto Playhouse website design',
-              categories: ["digital"],
+              categories: ["websites"],
               aspect: '1536 / 1024',
               fit: 'contain',
               position: 'top',
@@ -487,7 +776,7 @@ window.PortfolioData = {
               disciplines: ['Web Design', 'Brand'],
               image: 'images/display/southern-asphalt.jpg',
               alt: 'Southern Asphalt website design',
-              categories: ["digital"],
+              categories: ["websites"],
               aspect: '1536 / 1024',
               fit: 'contain',
               position: 'top',
@@ -632,12 +921,12 @@ window.PortfolioData = {
           "project": "ameriserv",
           "title": "AmeriServ Website",
           "disciplines": [
-            "Digital"
+            "Web Design"
           ],
           "image": "images/display/ameriserv-newsite.jpg",
           "alt": "AmeriServ website design",
           "categories": [
-            "digital"
+            "websites"
           ],
           "aspect": "1536 / 1024",
           "fit": "contain",
@@ -1051,12 +1340,12 @@ window.PortfolioData = {
           "project": "web",
           "title": "Sumter Packaging",
           "disciplines": [
-            "Digital"
+            "Web Design"
           ],
           "image": "images/display/spc-site.jpg",
           "alt": "Sumter Packaging website",
           "categories": [
-            "digital"
+            "websites"
           ],
           "aspect": "1536 / 1024",
           "fit": "contain",
@@ -1077,12 +1366,12 @@ window.PortfolioData = {
           "project": "web",
           "title": "SunPak",
           "disciplines": [
-            "Digital"
+            "Web Design"
           ],
           "image": "images/display/sunpak-site.jpg",
           "alt": "SunPak website",
           "categories": [
-            "digital"
+            "websites"
           ],
           "aspect": "1536 / 1024",
           "fit": "contain",
