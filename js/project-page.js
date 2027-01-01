@@ -31,14 +31,70 @@
     </figure>`
   ).join('');
 
-  const order = ['ameriserv', 'earlybird', 'signalpoint', 'mattress', 'goatwood'];
-  const routes = {
-    ameriserv: '../ameriserv/index.html',
-    earlybird: '../early-bird/index.html',
-    signalpoint: '../signal-point/index.html',
-    mattress: '../hygrocotton/index.html',
-    goatwood: '../goatwood/index.html'
-  };
+  if (project.url) {
+    const link = document.createElement('a');
+    link.href = project.url;
+    link.className = 'project-action';
+    link.textContent = 'Visit ' + project.title + ' ↗';
+    gallery.querySelector('figcaption').append(link);
+  }
+
+  if (project.demo) {
+    const sample = document.createElement('section');
+    sample.className = 'sample';
+    sample.setAttribute('aria-label', 'Interactive example');
+    sample.innerHTML = '<h2>Try the workflow</h2><p class="eyebrow">Interactive example · Sample data</p><p role="status"></p><div></div>';
+    gallery.prepend(sample);
+    const status = sample.querySelector('[role="status"]');
+    const actions = sample.querySelector('div');
+    function action(label, handler) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = label;
+      button.className = 'project-action';
+      button.onclick = handler;
+      actions.append(button);
+      return button;
+    }
+    if (key === 'scoreflow') {
+      const points = [];
+      const update = () => {
+        const home = points.filter(team => team === 'Foxes').length;
+        status.textContent = 'Family view · Set 3 · Foxes ' + (21 + home) + ' : ' + (19 + points.length - home) + ' Eagles' + (points.length === 4 ? ' · End of sample' : '');
+        undo.disabled = !points.length;
+        for (const button of teams) button.disabled = points.length >= 4;
+      };
+      const teams = ['Foxes', 'Eagles'].map(team => action(team + ' +1', () => {
+        points.push(team);
+        update();
+      }));
+      const undo = action('Undo', () => { points.pop(); update(); });
+      action('Reset', () => { points.length = 0; update(); });
+      update();
+    } else {
+      const steps = key === 'playflow' ? [
+        ['Two siblings arrive. One waiver is already on file.', 'Check waivers'],
+        ['Alex · Waiver on file. Sam · Waiver needed.', 'Simulate parent signing'],
+        ['Both waivers are on file. Two prepaid admissions available.', 'Check in both'],
+        ['Alex and Sam are checked in. Balance due: $0.', 'Start over']
+      ] : [
+        ['Gift carton · Proof 01 is ready for the customer.', 'Share proof'],
+        ['Customer review · The panel size needs a correction.', 'Request revision'],
+        ['Revision requested · The designer adjusts the panel.', 'Share proof 02'],
+        ['Gift carton · Proof 02 is ready for review.', 'Approve proof 02'],
+        ['Proof 02 approved for production. Proof 01 stays in the job history.', 'Start over']
+      ];
+      let step = 0;
+      const advance = action('', () => { step = (step + 1) % steps.length; update(); });
+      function update() {
+        [status.textContent, advance.textContent] = steps[step];
+      }
+      update();
+    }
+  }
+
+  const order = Object.keys(data.projectRoutes);
+  const routes = Object.fromEntries(order.map(id => [id, prefix + data.projectRoutes[id]]));
   const currentIndex = order.indexOf(key);
   const previous = order[(currentIndex - 1 + order.length) % order.length];
   const next = order[(currentIndex + 1) % order.length];
