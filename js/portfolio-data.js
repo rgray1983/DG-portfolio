@@ -119,6 +119,18 @@ window.PortfolioData = {
         "layout": "full",
         "alt": "Four GraphicsFlow cards with one item highlighted in Money & Finishing",
         "caption": "Each card opens a filtered view. Here, the green count points me straight to the one job that needs a final step."
+      },
+      {
+        "src": "images/display/graphicsflow-queue.svg",
+        "layout": "full",
+        "alt": "Work queue filtered to Needs me now, showing a packaging proof ready for quality control",
+        "caption": "I put the next action first. When I open the queue, I can see which proof needs a quality check before it goes to the customer."
+      },
+      {
+        "src": "images/display/graphicsflow-proof.svg",
+        "layout": "full",
+        "alt": "Sight In Pack carton artwork on a dimensioned dieline with measurement, barcode and note tools",
+        "caption": "A folding carton has to work across several panels. I built the proof viewer so a customer can zoom in, measure a panel and leave notes right on the artwork."
       }
     ],
     "demo": "graphicsflow"
@@ -542,8 +554,8 @@ window.PortfolioData = {
           "Production workflow",
           "Client portal"
         ],
-        "image": "images/display/graphicsflow.svg",
-        "alt": "GraphicsFlow operations dashboard for EXTN Graphics",
+        "image": "images/display/graphicsflow-proof.svg",
+        "alt": "GraphicsFlow proof viewer with packaging artwork and dieline dimensions",
         "categories": [
           "apps"
         ],
