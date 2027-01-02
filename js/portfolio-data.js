@@ -63,6 +63,12 @@ window.PortfolioData = {
         "layout": "portrait",
         "alt": "PlayFlow family search at check-in",
         "caption": "Staff can find returning families by name, email or phone, or add a new walk-in. Contact details shown are fictional."
+      },
+      {
+        "src": "images/display/playflow-checkout.svg",
+        "layout": "full",
+        "alt": "PlayFlow child waiver status and family checkout",
+        "caption": "Staff can see which child needs a waiver and start the signature process without leaving the family record. The checkout panel keeps the admission total in view. Family details are fictional."
       }
     ],
     "demo": "playflow"
