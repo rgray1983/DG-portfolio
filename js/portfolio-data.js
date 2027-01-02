@@ -71,6 +71,12 @@ window.PortfolioData = {
         "caption": "Staff can see which child needs a waiver and start the signature process without leaving the family record. The checkout panel keeps the admission total in view. Family details are fictional."
       },
       {
+        "src": "images/display/playflow-parent.svg",
+        "layout": "full",
+        "alt": "PlayFlow Parent Portal on mobile with a close-up of a signed waiver",
+        "caption": "Parents can check each child’s waiver status, open the signed document or update the child’s details before arriving. All family information shown is fictional."
+      },
+      {
         "src": "images/display/playflow-pos.svg",
         "layout": "full",
         "alt": "PlayFlow point of sale: product tabs, order summary and payment keypad",
