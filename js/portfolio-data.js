@@ -210,9 +210,9 @@ window.PortfolioData = {
     "images": [
       {
         "src": "images/display/tek.svg",
-        "alt": "TekSolutions1 homepage with network installation photograph",
+        "alt": "TekSolutions1 homepage with a network rack above cabling, fiber and security camera services",
         "layout": "full",
-        "caption": "Homepage mockup adapted from the site design."
+        "caption": "I used a close-up of a network rack to show what low-voltage work looks like. The service cards below help visitors find the right installation for their facility."
       }
     ],
     "url": "https://www.teksolutions1.com/"
@@ -620,7 +620,7 @@ window.PortfolioData = {
           "Development"
         ],
         "image": "images/display/tek.svg",
-        "alt": "TekSolutions1 homepage with network installation photograph",
+        "alt": "TekSolutions1 homepage with a network rack above cabling, fiber and security camera services",
         "categories": [
           "websites"
         ],
