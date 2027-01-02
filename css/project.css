@@ -47,3 +47,12 @@
     font-size: clamp(2rem, 2.8125vw, 4.5rem);
   }
 }
+
+.sample { grid-column: 1/-1; padding: clamp(1rem, 3vw, 3rem); background: var(--panel); border: 1px solid var(--line); }
+.sample h2 { margin: 0 0 .8rem; font-size: clamp(1.5rem, 3vw, 2.5rem); }
+.sample [role=status] { line-height: 1.5; font-size: 1.15rem; }
+.project-action { display: inline-block; margin: .6rem .6rem 0 0; padding: .85rem 1rem; background: var(--soft); color: var(--ink); font: 700 .88rem Inter, sans-serif; border: none; text-decoration: none; cursor: pointer; }
+.project-action:disabled { opacity: .5; cursor: default; }
+.project-action:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.figure .project-action { display: table; }
+body:is([data-project="graphicsflow"],[data-project="tek"],[data-project="scoreflow"],[data-project="extn"],[data-project="playflow"]) .title { font-size: clamp(2rem, 9vw, 6rem); overflow-wrap: anywhere; }

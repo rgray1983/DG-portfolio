@@ -4,10 +4,17 @@ window.PortfolioData = {
     { id: 'packaging', label: 'Packaging' },
     { id: 'branding', label: 'Branding' },
     { id: 'apparel', label: 'Apparel' },
-    { id: 'digital', label: 'Digital' }
+    { id: 'websites', label: 'Websites' },
+    { id: 'apps', label: 'Apps' }
   ],
 
   projectRoutes: {
+  "playflow": "work/playflow/index.html",
+  "graphicsflow": "work/graphicsflow/index.html",
+  "scoreflow": "work/scoreflow/index.html",
+  "tek": "work/tek/index.html",
+  "extn": "work/extn/index.html",
+
     ameriserv: 'work/ameriserv/index.html',
     earlybird: 'work/early-bird/index.html',
     signalpoint: 'work/signal-point/index.html',
@@ -16,6 +23,233 @@ window.PortfolioData = {
   },
 
   projects: {
+  "playflow": {
+    "title": "PlayFlow",
+    "kicker": "Staff dashboard · Parent portal",
+    "intro": "I designed PlayFlow around the moment a family walks into an indoor playground. Staff need to know who can play, who needs a waiver and what’s already been paid.",
+    "meta": [
+      "Role: Design & development",
+      "Application design"
+    ],
+    "sections": [
+      {
+        "title": "The challenge",
+        "copy": "A parent may arrive with several children. A single status for the family can hide a missing waiver for one child."
+      },
+      {
+        "title": "Design decisions",
+        "copy": "I put the waiver status next to each child and kept the running total close to the check-in action. Staff can keep the conversation going while they work."
+      },
+      {
+        "title": "The handoff",
+        "copy": "Parents can handle waivers and party bookings before they arrive. Staff see the same visit and booking details at the counter."
+      }
+    ],
+    "images": [
+      {
+        "src": "images/display/playflow.svg",
+        "alt": "PlayFlow staff dashboard for Palmetto Playhouse",
+        "layout": "full",
+        "caption": "The dashboard brings attendance, party bookings and daily sales together. Shown in sandbox mode."
+      },
+      {
+        "src": "images/display/playflow-actions.svg",
+        "layout": "large",
+        "alt": "PlayFlow quick actions",
+        "caption": "Staff can start a check-in, book a party, open the register or look up a family from the same panel."
+      },
+      {
+        "src": "images/display/playflow-checkin.svg",
+        "layout": "portrait",
+        "alt": "PlayFlow family search at check-in",
+        "caption": "Staff can find returning families by name, email or phone, or add a new walk-in. Contact details shown are fictional."
+      },
+      {
+        "src": "images/display/playflow-checkout.svg",
+        "layout": "full",
+        "alt": "PlayFlow child waiver status and family checkout",
+        "caption": "Staff can see which child needs a waiver and start the signature process without leaving the family record. The checkout panel keeps the admission total in view. Family details are fictional."
+      },
+      {
+        "src": "images/display/playflow-parent.svg",
+        "layout": "full",
+        "alt": "PlayFlow Parent Portal on mobile with a close-up of a signed waiver",
+        "caption": "Parents can check each child’s waiver status, open the signed document or update the child’s details before arriving. All family information shown is fictional."
+      },
+      {
+        "src": "images/display/playflow-pos.svg",
+        "layout": "full",
+        "alt": "PlayFlow point of sale: product tabs, order summary and payment keypad",
+        "caption": "Staff can combine admissions, snacks and retail items in one sale. The keypad keeps the total visible as staff switch between cash and card. Detail views from the register."
+      }
+    ],
+    "demo": "playflow"
+  },
+  "graphicsflow": {
+    "title": "GraphicsFlow",
+    "kicker": "Production workflow · Client portal",
+    "intro": "I built GraphicsFlow to run design jobs at EXTN Graphics, from the first request through artwork approval and billing.",
+    "meta": [
+      "Role: Design & development",
+      "Application design"
+    ],
+    "sections": [
+      {
+        "title": "The challenge",
+        "copy": "Feedback can arrive several revisions into a job. The production question is simple: which version did the customer approve?"
+      },
+      {
+        "title": "Design decisions",
+        "copy": "I organized the work around a job record, giving the artwork, customer and approval status a common reference."
+      },
+      {
+        "title": "The handoff",
+        "copy": "The customer portal gives clients a place to review proofs and share them with an end customer. A revision request sends the work back for another pass."
+      }
+    ],
+    "images": [
+      {
+        "src": "images/display/graphicsflow.svg",
+        "alt": "GraphicsFlow operations dashboard for EXTN Graphics",
+        "layout": "full",
+        "caption": "I put four questions above the job list: What’s urgent? What’s mine? Who am I waiting on? What’s left to finish?"
+      },
+      {
+        "src": "images/display/graphicsflow-priorities.svg",
+        "layout": "full",
+        "alt": "Four GraphicsFlow cards with one item highlighted in Money & Finishing",
+        "caption": "Each card opens a filtered view. Here, the green count points me straight to the one job that needs a final step."
+      },
+      {
+        "src": "images/display/graphicsflow-queue.svg",
+        "layout": "full",
+        "alt": "Sample queue with eight packaging jobs and their next actions, from quoting to billing",
+        "caption": "I put the next action first. In this sample queue, I can see which proof needs a quality check and which carton is ready to invoice."
+      },
+      {
+        "src": "images/display/graphicsflow-proof.svg",
+        "layout": "full",
+        "alt": "Sight In Pack carton artwork on a dimensioned dieline with measurement, barcode and note tools",
+        "caption": "A folding carton has to work across several panels. I built the proof viewer so a customer can zoom in, measure a panel and leave notes right on the artwork."
+      }
+    ],
+    "demo": "graphicsflow"
+  },
+  "scoreflow": {
+    "title": "ScoreFlow",
+    "kicker": "Mobile scoring · Live viewer",
+    "intro": "I designed ScoreFlow for the parent keeping score courtside and the family following a volleyball match from home.",
+    "meta": [
+      "Role: Design & development",
+      "Application design"
+    ],
+    "sections": [
+      {
+        "title": "The challenge",
+        "copy": "A rally ends, the whistle blows and the next serve is already coming. The person keeping score has seconds to record a point."
+      },
+      {
+        "title": "Design decisions",
+        "copy": "I separated the scoring controls from the family view. The scorer can correct a tap, while viewers see the score without any editing controls."
+      },
+      {
+        "title": "The handoff",
+        "copy": "A shareable match view keeps the set and score together. It gives family members a way to follow the match without asking for updates."
+      }
+    ],
+    "images": [
+      {
+        "src": "images/display/scoreflow.svg",
+        "alt": "ScoreFlow landscape scoring controls with the Blazers serving at 7–6 in set two",
+        "layout": "full",
+        "caption": "The Blazers lead 7–6 after seven straight points. I put the run and serving indicator beside the team logo so the scorer can read both without losing sight of the score."
+      },
+      {
+        "src": "images/display/scoreflow-spectator.svg",
+        "alt": "Spectator concept showing the Blazers serving at 7–6 in set two, with no scoring controls",
+        "layout": "full",
+        "caption": "Spectator view concept. I removed the scoring controls so families can see the score, who’s serving and how the Blazers took the lead with seven straight points."
+      },
+      {
+        "src": "images/display/scoreflow-mobile.svg",
+        "alt": "ScoreFlow home screen, saved Blazers team settings and portrait scoring controls above the Fan Zone",
+        "layout": "full",
+        "caption": "I wanted parents to set up their team once. The home screen remembers the team and lets them pick up a match where they left off."
+      },
+      {
+        "src": "images/display/scoreflow-kill.svg",
+        "alt": "A red and white KILL! callout for the Blazers over the landscape scoreboard",
+        "layout": "full",
+        "caption": "The score tells you who won the point. I designed the callout to show how they won it."
+      }
+    ],
+    "demo": "scoreflow"
+  },
+  "tek": {
+    "title": "TekSolutions1",
+    "kicker": "Web design · Development",
+    "intro": "I rebuilt a commercial technology website around a question customers can answer: what do you need installed at your facility?",
+    "meta": [
+      "Role: Design & development",
+      "Responsive website"
+    ],
+    "sections": [
+      {
+        "title": "The challenge",
+        "copy": "Structured cabling, surveillance and access control serve different needs. Visitors need to recognize their project quickly."
+      },
+      {
+        "title": "Design decisions",
+        "copy": "I paired plain service names with installation photography. A close view of the network rack shows the workmanship before visitors read the details."
+      },
+      {
+        "title": "The handoff",
+        "copy": "Service pages and the project gallery lead into a contact form so visitors can describe their facility and the scope of the work."
+      }
+    ],
+    "images": [
+      {
+        "src": "images/display/tek.svg",
+        "alt": "TekSolutions1 homepage with a network rack above cabling, fiber and security camera services",
+        "layout": "full",
+        "caption": "I used a close-up of a network rack to show what low-voltage work looks like. The service cards below help visitors find the right installation for their facility."
+      }
+    ],
+    "url": "https://www.teksolutions1.com/"
+  },
+  "extn": {
+    "title": "EXTN Graphics",
+    "kicker": "Brand identity · Web development",
+    "intro": "I designed my studio website for packaging teams that need an extra set of hands when production work piles up.",
+    "meta": [
+      "Role: Design & development",
+      "Responsive website"
+    ],
+    "sections": [
+      {
+        "title": "The challenge",
+        "copy": "A production manager needs to know what I can take on, what to send and how the finished files will come back."
+      },
+      {
+        "title": "Design decisions",
+        "copy": "I used the bracketed X from the identity as a visual anchor and organized services around practical jobs like adapting artwork to a dieline."
+      },
+      {
+        "title": "The handoff",
+        "copy": "The process page explains the handoff. A project inquiry starts the conversation, while returning clients can go straight to their portal."
+      }
+    ],
+    "images": [
+      {
+        "src": "images/display/extn.svg",
+        "alt": "EXTN Graphics homepage with a production bottleneck headline beside a proof of the studio logo",
+        "layout": "full",
+        "caption": "I paired the headline with a proof of my own logo to show the steps from a new request to artwork ready for approval."
+      }
+    ],
+    "url": "https://www.extngraphics.com/"
+  },
+
     ameriserv: {
       kicker: 'Brand Identity · Web Design · Brand Guidelines',
       title: 'AmeriServ Rebrand',
@@ -226,7 +460,7 @@ window.PortfolioData = {
       meta: ['Responsive Design', 'UI Layout', 'Marketing Sites'],
       sections: [],
       images: [
-        { src: 'images/display/pph-site.jpg', alt: 'Palmetto Playhouse website', layout: 'full', caption: 'Booking-focused website with a clear structure for parents, events, and future growth.', featured: true },
+        { src: 'images/display/pph-home.svg', alt: 'Palmetto Playhouse homepage with a video welcome, birthday party booking and Unlimited Play memberships', layout: 'full', caption: 'I paired a video welcome with a prominent party booking button, then introduced Unlimited Play for families who visit regularly.', featured: true },
         { src: 'images/display/southern-asphalt.jpg', alt: 'Southern Asphalt website', layout: 'large', caption: 'Brand-forward website layout created to communicate services clearly and quickly.' },
         { src: 'images/display/spc-site.jpg', alt: 'Sumter Packaging website', layout: 'half', caption: 'Corporate website redesign focused on clearer structure and a stronger digital presence.' },
         { src: 'images/display/sunpak-site.jpg', alt: 'SunPak website', layout: 'half', caption: 'Packaging company website designed for clean presentation and customer-facing clarity.' },
@@ -298,6 +532,127 @@ window.PortfolioData = {
             }
           ]
         },
+  {
+    "id": "r-playflow",
+    "rhythm": "hero",
+    "align": "end",
+    "items": [
+      {
+        "id": "playflow",
+        "project": "playflow",
+        "title": "PlayFlow",
+        "disciplines": [
+          "Staff dashboard",
+          "Parent portal"
+        ],
+        "image": "images/display/playflow.svg",
+        "alt": "PlayFlow staff dashboard for Palmetto Playhouse",
+        "categories": [
+          "apps"
+        ],
+        "aspect": "8 / 5",
+        "fit": "contain",
+        "tone": "ink",
+        "span": 12,
+        "width": 2400,
+        "height": 1500
+      }
+    ]
+  },
+  {
+    "id": "r-apps",
+    "rhythm": "pair",
+    "align": "end",
+    "items": [
+      {
+        "id": "graphicsflow",
+        "project": "graphicsflow",
+        "title": "GraphicsFlow",
+        "disciplines": [
+          "Production workflow",
+          "Client portal"
+        ],
+        "image": "images/display/graphicsflow-proof.svg",
+        "alt": "GraphicsFlow proof viewer with packaging artwork and dieline dimensions",
+        "categories": [
+          "apps"
+        ],
+        "aspect": "8 / 5",
+        "fit": "contain",
+        "tone": "ink",
+        "span": 6,
+        "width": 2304,
+        "height": 1440
+      },
+      {
+        "id": "scoreflow",
+        "project": "scoreflow",
+        "title": "ScoreFlow",
+        "disciplines": [
+          "Mobile scoring",
+          "Live viewer"
+        ],
+        "image": "images/display/scoreflow.svg",
+        "alt": "ScoreFlow landscape scoring controls with the Blazers serving at 7–6 in set two",
+        "categories": [
+          "apps"
+        ],
+        "aspect": "8 / 5",
+        "fit": "contain",
+        "tone": "ink",
+        "span": 6,
+        "width": 1440,
+        "height": 900
+      }
+    ]
+  },
+  {
+    "id": "r-websites",
+    "rhythm": "pair",
+    "align": "end",
+    "items": [
+      {
+        "id": "tek",
+        "project": "tek",
+        "title": "TekSolutions1",
+        "disciplines": [
+          "Web design",
+          "Development"
+        ],
+        "image": "images/display/tek.svg",
+        "alt": "TekSolutions1 homepage with a network rack above cabling, fiber and security camera services",
+        "categories": [
+          "websites"
+        ],
+        "aspect": "8 / 5",
+        "fit": "contain",
+        "tone": "ink",
+        "span": 6,
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "id": "extn",
+        "project": "extn",
+        "title": "EXTN Graphics",
+        "disciplines": [
+          "Brand identity",
+          "Web development"
+        ],
+        "image": "images/display/extn.svg",
+        "alt": "EXTN Graphics homepage with a production bottleneck headline beside a proof of the studio logo",
+        "categories": [
+          "websites"
+        ],
+        "aspect": "8 / 5",
+        "fit": "contain",
+        "tone": "ink",
+        "span": 6,
+        "width": 1440,
+        "height": 900
+      }
+    ]
+  },
     {
           id: 'r-mattress',
           rhythm: 'chapter',
@@ -430,9 +785,9 @@ window.PortfolioData = {
               project: 'web',
               title: "Palmetto Playhouse",
               disciplines: ['Web Design', 'Interface'],
-              image: 'images/display/pph-site.jpg',
-              alt: 'Palmetto Playhouse website design',
-              categories: ["digital"],
+              image: 'images/display/pph-home.svg',
+              alt: 'Palmetto Playhouse homepage featuring party booking and Unlimited Play',
+              categories: ["websites"],
               aspect: '1536 / 1024',
               fit: 'contain',
               position: 'top',
@@ -487,7 +842,7 @@ window.PortfolioData = {
               disciplines: ['Web Design', 'Brand'],
               image: 'images/display/southern-asphalt.jpg',
               alt: 'Southern Asphalt website design',
-              categories: ["digital"],
+              categories: ["websites"],
               aspect: '1536 / 1024',
               fit: 'contain',
               position: 'top',
@@ -632,12 +987,12 @@ window.PortfolioData = {
           "project": "ameriserv",
           "title": "AmeriServ Website",
           "disciplines": [
-            "Digital"
+            "Web Design"
           ],
           "image": "images/display/ameriserv-newsite.jpg",
           "alt": "AmeriServ website design",
           "categories": [
-            "digital"
+            "websites"
           ],
           "aspect": "1536 / 1024",
           "fit": "contain",
@@ -1051,12 +1406,12 @@ window.PortfolioData = {
           "project": "web",
           "title": "Sumter Packaging",
           "disciplines": [
-            "Digital"
+            "Web Design"
           ],
           "image": "images/display/spc-site.jpg",
           "alt": "Sumter Packaging website",
           "categories": [
-            "digital"
+            "websites"
           ],
           "aspect": "1536 / 1024",
           "fit": "contain",
@@ -1077,12 +1432,12 @@ window.PortfolioData = {
           "project": "web",
           "title": "SunPak",
           "disciplines": [
-            "Digital"
+            "Web Design"
           ],
           "image": "images/display/sunpak-site.jpg",
           "alt": "SunPak website",
           "categories": [
-            "digital"
+            "websites"
           ],
           "aspect": "1536 / 1024",
           "fit": "contain",
