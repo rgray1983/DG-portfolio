@@ -242,9 +242,9 @@ window.PortfolioData = {
     "images": [
       {
         "src": "images/display/extn.svg",
-        "alt": "EXTN Graphics homepage featuring the bracketed X",
+        "alt": "EXTN Graphics homepage with a production bottleneck headline beside a proof of the studio logo",
         "layout": "full",
-        "caption": "Homepage mockup adapted from the site design."
+        "caption": "I paired the headline with a proof of my own logo to show the steps from a new request to artwork ready for approval."
       }
     ],
     "url": "https://www.extngraphics.com/"
@@ -640,7 +640,7 @@ window.PortfolioData = {
           "Web development"
         ],
         "image": "images/display/extn.svg",
-        "alt": "EXTN Graphics homepage featuring the bracketed X",
+        "alt": "EXTN Graphics homepage with a production bottleneck headline beside a proof of the studio logo",
         "categories": [
           "websites"
         ],
