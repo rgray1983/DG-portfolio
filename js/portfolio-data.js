@@ -110,9 +110,15 @@ window.PortfolioData = {
     "images": [
       {
         "src": "images/display/graphicsflow.svg",
-        "alt": "GraphicsFlow job dashboard with proof status",
+        "alt": "GraphicsFlow operations dashboard for EXTN Graphics",
         "layout": "full",
-        "caption": "Interface illustration with fictional sample data."
+        "caption": "I put four questions above the job list: What’s urgent? What’s mine? Who am I waiting on? What’s left to finish?"
+      },
+      {
+        "src": "images/display/graphicsflow-priorities.svg",
+        "layout": "full",
+        "alt": "Four GraphicsFlow cards with one item highlighted in Money & Finishing",
+        "caption": "Each card opens a filtered view. Here, the green count points me straight to the one job that needs a final step."
       }
     ],
     "demo": "graphicsflow"
@@ -537,7 +543,7 @@ window.PortfolioData = {
           "Client portal"
         ],
         "image": "images/display/graphicsflow.svg",
-        "alt": "GraphicsFlow job dashboard with proof status",
+        "alt": "GraphicsFlow operations dashboard for EXTN Graphics",
         "categories": [
           "apps"
         ],
@@ -545,8 +551,8 @@ window.PortfolioData = {
         "fit": "contain",
         "tone": "ink",
         "span": 6,
-        "width": 1440,
-        "height": 900
+        "width": 2304,
+        "height": 1440
       },
       {
         "id": "scoreflow",
