@@ -54,9 +54,15 @@ window.PortfolioData = {
       },
       {
         "src": "images/display/playflow-actions.svg",
-        "layout": "full",
+        "layout": "large",
         "alt": "PlayFlow quick actions",
         "caption": "Staff can start a check-in, book a party, open the register or look up a family from the same panel."
+      },
+      {
+        "src": "images/display/playflow-checkin.svg",
+        "layout": "portrait",
+        "alt": "PlayFlow family search at check-in",
+        "caption": "Staff can find returning families by name, email or phone, or add a new walk-in. Contact details shown are fictional."
       }
     ],
     "demo": "playflow"
