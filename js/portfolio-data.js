@@ -160,9 +160,21 @@ window.PortfolioData = {
     "images": [
       {
         "src": "images/display/scoreflow.svg",
-        "alt": "ScoreFlow scoring controls and family view on two phones",
+        "alt": "ScoreFlow landscape scoring controls with the Blazers serving at 7–6 in set two",
         "layout": "full",
-        "caption": "Interface illustration with fictional sample data."
+        "caption": "The Blazers lead 7–6 after seven straight points. I put the run and serving indicator beside the team logo so the scorer can read both without losing sight of the score."
+      },
+      {
+        "src": "images/display/scoreflow-mobile.svg",
+        "alt": "ScoreFlow home screen, saved Blazers team settings and portrait scoring controls above the Fan Zone",
+        "layout": "full",
+        "caption": "I wanted parents to set up their team once. The home screen remembers the team and lets them pick up a match where they left off."
+      },
+      {
+        "src": "images/display/scoreflow-kill.svg",
+        "alt": "A red and white KILL! callout for the Blazers over the landscape scoreboard",
+        "layout": "full",
+        "caption": "The score tells you who won the point. I designed the callout to show how they won it."
       }
     ],
     "demo": "scoreflow"
@@ -575,7 +587,7 @@ window.PortfolioData = {
           "Live viewer"
         ],
         "image": "images/display/scoreflow.svg",
-        "alt": "ScoreFlow scoring controls and family view on two phones",
+        "alt": "ScoreFlow landscape scoring controls with the Blazers serving at 7–6 in set two",
         "categories": [
           "apps"
         ],
