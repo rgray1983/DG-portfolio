@@ -123,8 +123,8 @@ window.PortfolioData = {
       {
         "src": "images/display/graphicsflow-queue.svg",
         "layout": "full",
-        "alt": "Work queue filtered to Needs me now, showing a packaging proof ready for quality control",
-        "caption": "I put the next action first. When I open the queue, I can see which proof needs a quality check before it goes to the customer."
+        "alt": "Sample queue with eight packaging jobs and their next actions, from quoting to billing",
+        "caption": "I put the next action first. In this sample queue, I can see which proof needs a quality check and which carton is ready to invoice."
       },
       {
         "src": "images/display/graphicsflow-proof.svg",
