@@ -69,6 +69,12 @@ window.PortfolioData = {
         "layout": "full",
         "alt": "PlayFlow child waiver status and family checkout",
         "caption": "Staff can see which child needs a waiver and start the signature process without leaving the family record. The checkout panel keeps the admission total in view. Family details are fictional."
+      },
+      {
+        "src": "images/display/playflow-pos.svg",
+        "layout": "full",
+        "alt": "PlayFlow point of sale: product tabs, order summary and payment keypad",
+        "caption": "Staff can combine admissions, snacks and retail items in one sale. The keypad keeps the total visible as staff switch between cash and card. Detail views from the register."
       }
     ],
     "demo": "playflow"
