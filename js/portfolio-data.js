@@ -165,6 +165,12 @@ window.PortfolioData = {
         "caption": "The Blazers lead 7–6 after seven straight points. I put the run and serving indicator beside the team logo so the scorer can read both without losing sight of the score."
       },
       {
+        "src": "images/display/scoreflow-spectator.svg",
+        "alt": "Spectator concept showing the Blazers serving at 7–6 in set two, with no scoring controls",
+        "layout": "full",
+        "caption": "Spectator view concept. I removed the scoring controls so families can see the score, who’s serving and how the Blazers took the lead with seven straight points."
+      },
+      {
         "src": "images/display/scoreflow-mobile.svg",
         "alt": "ScoreFlow home screen, saved Blazers team settings and portrait scoring controls above the Fan Zone",
         "layout": "full",
