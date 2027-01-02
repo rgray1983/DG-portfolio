@@ -20,43 +20,11 @@
 
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  function flattenItems(rows) {
-    return rows.flatMap((row) => row.items.map((item) => ({ ...item, rowId: row.id, rhythm: row.rhythm, align: row.align })));
-  }
-
-  function itemMatches(item, filter) {
-    if (filter === 'all') return true;
-    return (item.categories || []).includes(filter);
-  }
-
-  function visibleRows() {
-    if (activeFilter === 'all') return data.workLayout;
-
-    return data.workLayout
-      .map((row) => {
-        const items = row.items.filter((item) => itemMatches(item, activeFilter));
-        if (!items.length) return null;
-
-        if (items.length === 1 && row.items.length > 1) {
-          const solo = { ...items[0] };
-          if (solo.span < 8) {
-            solo.span = Math.min(8, Math.max(solo.span, 7));
-            solo.start = solo.start ? Math.min(solo.start, 5) : undefined;
-          }
-          return {
-            ...row,
-            rhythm: solo.featured ? 'chapter' : 'aside',
-            items: [solo]
-          };
-        }
-
-        return { ...row, items };
-      })
-      .filter(Boolean);
-  }
+  const allItems = data.workLayout.flatMap(row => row.items);
 
   function visibleItems() {
-    return flattenItems(visibleRows());
+    if (activeFilter === 'all') return allItems;
+    return allItems.filter(item => item.categories?.includes(activeFilter));
   }
 
   function pad(num) {
@@ -71,16 +39,7 @@
     return `ed-frame ed-frame--${item.tone || 'ink'}${item.fit === 'contain' ? ' ed-frame--contain' : ''}`;
   }
 
-  function columnStyle(item, index, total) {
-    if (total === 1 && !item.start && item.span === 12) {
-      return '--ed-span:12;--ed-start:auto';
-    }
-    const start = item.start ? item.start : 'auto';
-    return `--ed-span:${item.span || 12};--ed-start:${start}`;
-  }
-
-  function renderItem(item, number, total, position) {
-    const objectPos = item.position === 'top' ? 'object-position:top' : '';
+  function renderItem(item, number, total) {
     const route = data.projectRoutes && data.projectRoutes[item.project];
     const openHit = route
       ? `<a class="ed-hit" href="${route}" aria-label="View case study: ${item.title}">`
@@ -88,9 +47,9 @@
     const closeHit = route ? '</a>' : '</button>';
 
     return `
-      <article class="ed-item reveal" style="${columnStyle(item, position, total)}">
+      <article class="ed-item reveal">
         ${openHit}
-          <div class="${frameClass(item)}" style="aspect-ratio:${item.aspect}">
+          <div class="${frameClass(item)}">
             <img
               src="${item.image}"
               alt="${item.alt}"
@@ -98,7 +57,6 @@
               height="${item.height}"
               loading="lazy"
               decoding="async"
-              style="${objectPos}"
             />
           </div>
           <div class="ed-meta">
@@ -117,19 +75,10 @@
   }
 
   function render() {
-    const rows = visibleRows();
-    const items = flattenItems(rows);
+    const items = visibleItems();
     const total = items.length;
-    let n = 0;
-
-    gallery.innerHTML = rows.map((row) => {
-      const html = row.items.map((item) => {
-        n += 1;
-        return renderItem(item, n, total, n);
-      }).join('');
-
-      return `<div class="ed-row ed-row--${row.rhythm} ed-row--${row.align}" data-row="${row.id}">${html}</div>`;
-    }).join('') || '<p class="ed-lede">No work in this category yet.</p>';
+    gallery.innerHTML = items.map((item, index) => renderItem(item, index + 1, total))
+      .join('') || '<p class="ed-lede">No work in this category yet.</p>';
 
     if (countEl) {
       countEl.textContent = pad(total);
@@ -166,7 +115,7 @@
   }
 
   function findItem(id) {
-    return flattenItems(data.workLayout).find((item) => item.id === id);
+    return allItems.find((item) => item.id === id);
   }
 
   function imageClass(layout) {
